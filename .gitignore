@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+_clean_scraped.csv
+_merge.py
+_final_clean.csv
+_reactions_clean.csv
