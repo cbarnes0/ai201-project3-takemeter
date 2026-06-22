@@ -21,7 +21,7 @@ boundary is `hot_take`↔`reaction` (emotion vs. durable judgment) — the most 
 the data revealed about the label design.
 
 ## Demo Video
-
+[Demo Video](https://drive.google.com/file/d/1bxP0vTi7DUDQV45p7NVPxeuXRPNFhaEV/view?usp=sharing)
 
 ## Why r/leagueoflegends
 The sub's discourse separates cleanly into the three classes by context: balance and
